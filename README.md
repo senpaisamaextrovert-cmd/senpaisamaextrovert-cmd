@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**senpaisamaextrovert-cmd/senpaisamaextrovert-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hello, I'm Senpai 👋
 
-Here are some ideas to get you started:
+## About Me
+- Learning Python programming
+- Exploring software development
+- Interested in Telegram Bot Development
+- Learning AI and automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- GitHub
+- Telegram Bot API
+
+## Projects
+- Smart Calculator
+- Number Guessing Game
+- Password Generator
+- To-Do List App
+- Telegram Welcome Bot
+
+## Goals
+Building useful projects and improving my coding skills.
